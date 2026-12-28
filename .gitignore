@@ -1,0 +1,11 @@
+.env
+.notes/
+*.lock
+data/
+.DS_Store
+.venv
+__pycache__
+.ipynb_checkpoints
+.pytest_cache
+.ruff_cache
+.devcontainer-lock.json

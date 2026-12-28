@@ -1,0 +1,20 @@
+[project]
+name = "fmd-notebook"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyterlab",
+    "matplotlib",
+    "numpy",
+    "optuna>=4.9.0",
+    "pandas",
+    "scikit-learn",
+    "seaborn"
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel",
+    "pytest",
+    "ruff",
+]

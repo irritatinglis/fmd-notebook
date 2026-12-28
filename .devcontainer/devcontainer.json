@@ -1,0 +1,21 @@
+{
+  "name": "Python Data Science",
+  "build": {
+    "dockerfile": "Containerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "EditorConfig.EditorConfig",
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-toolsai.jupyter"
+      ]
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "containerUser": "vscode",
+  "remoteEnv": {
+    "BASH_ENV": "${containerWorkingFolder}/.devcontainer/bashrc"
+  }
+}
